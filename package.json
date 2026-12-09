@@ -19,5 +19,10 @@
   "bugs": {
     "url": "https://github.com/gmcp-dev/roadmapsh-nodejs/issues"
   },
-  "homepage": "https://github.com/gmcp-dev/roadmapsh-nodejs#readme"
+  "homepage": "https://github.com/gmcp-dev/roadmapsh-nodejs#readme",
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.16.0",
+    "globals": "17.15.0"
+  }
 }
