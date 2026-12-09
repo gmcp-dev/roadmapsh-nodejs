@@ -1,0 +1,21 @@
+{
+  "name": "roadmapsh-nodejs",
+  "version": "1.0.0",
+  "description": "A collection of small and medium-sized projects for practicing the concepts and skills covered by the [Node.js Developer Roadmap: Learn to become a modern node.js developer](https://roadmap.sh/nodejs).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gmcp-dev/roadmapsh-nodejs.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/gmcp-dev/roadmapsh-nodejs/issues"
+  },
+  "homepage": "https://github.com/gmcp-dev/roadmapsh-nodejs#readme"
+}
