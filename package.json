@@ -4,7 +4,9 @@
   "description": "A collection of small and medium-sized projects for practicing the concepts and skills covered by the [Node.js Developer Roadmap: Learn to become a modern node.js developer](https://roadmap.sh/nodejs).",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "pretest": "echo \"Pre Hello\"",
+    "test": "echo \"Hello\"",
+    "posttest": "echo \"Post Hello\""
   },
   "repository": {
     "type": "git",
